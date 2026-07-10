@@ -1,0 +1,104 @@
+# ==========================================
+# Professional Gitignore Template
+# Covers: Python, Node.js, Web, OS, IDEs
+# ==========================================
+
+# --- Operating System Files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# --- IDEs and Editors ---
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+.project
+.classpath
+.cproject
+.settings/
+
+# --- Environment Secrets ---
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.*.local
+*.pem
+*.key
+*.cert
+
+# --- Logs & Diagnostics ---
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.venv
+venv/
+ENV/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# --- Node / Frontend ---
+node_modules/
+jspm_packages/
+.next/
+.nuxt/
+out/
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.docusaurus/
+.svelte-kit/
+.turbo/
+
+# --- Testing & Coverage ---
+coverage/
+.nyc_output/
+
+# --- Packaging & Lock files (Optional - usually commit lock files, but ignore if needed)
+# Keep lock files unless explicitly requested to ignore
+# .yarn/install-state.gz

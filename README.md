@@ -1,108 +1,118 @@
-# ⚡ Professional Workspace Starter
+# 🧠 AI Engineering: From First Principles to Research Lab
 
-[![CI Pipeline](https://github.com/username/project/actions/workflows/ci.yml/badge.svg)](https://github.com/username/project/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
-[![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](CODE_OF_CONDUCT.md)
 
-Welcome to your clean, production-grade workspace. This repository is configured to meet enterprise software engineering standards, featuring structured Git practices, pre-configured GitHub Actions CI/CD workflows, issue templates, code formatting pipelines, and community standards documentation.
+> *"The people who are crazy enough to think they can change the world are the ones who do."*
+
+**A self-directed, 24-month curriculum to become a systems-level AI Research Engineer — built entirely from scratch.**
+
+This repository documents my complete journey from programming fundamentals through custom GPU kernel authoring, distributed training infrastructure, reinforcement learning from human feedback, and production voice AI systems. Every algorithm is implemented from first principles. Every concept is backed by runnable code.
+
+---
+
+## 🎯 Mission
+
+Prepare for research engineering roles at frontier AI laboratories by building **deep, verifiable understanding** of the entire modern AI stack — not through courses and certificates, but through **from-scratch implementations, paper reproductions, and open-source contributions**.
+
+### Target Domains
+- **Voice & Audio AI** — Voice Activity Detection, ASR, TTS (Sarvam AI focus)
+- **Large Language Models** — Pre-training, fine-tuning, RLHF/GRPO, inference optimization
+- **Distributed Systems** — Megatron-LM parallelism, DeepSpeed, custom CUDA/Triton kernels
+- **Agentic AI** — Tool-calling agents, multi-agent orchestration, search-based reasoning (MCTS)
 
 ---
 
 ## 📂 Repository Structure
 
-The repository is structured as a clean slate, optimized for scalability:
-
-```text
-.
-├── .github/                  # GitHub Configuration
-│   ├── ISSUE_TEMPLATE/       # Structured bug and feature templates
-│   │   ├── bug_report.md
-│   │   └── feature_request.md
-│   ├── workflows/            # GitHub Actions CI/CD pipelines
-│   │   └── ci.yml
-│   └── PULL_REQUEST_TEMPLATE.md
-├── .gitignore                # Production-grade git exclusions
-├── CODE_OF_CONDUCT.md        # Community guidelines & code of conduct
-├── CONTRIBUTING.md           # Developer guidelines & branching flow
-├── LICENSE                   # Open-source license (MIT)
-└── README.md                 # Project root documentation (this file)
 ```
+kesha_Soul_Action/                     # The main curriculum
+│
+├── py_king_part_1/                    # Core Python (CPython internals, OOP, FP)
+├── py_king_part_2/                    # Advanced Python (async, GC, profiling, patterns)
+├── py_king_part_3/                    # Linear Algebra (SVD, PCA, eigendecomposition)
+├── py_king_part_4/                    # Calculus & Optimization (autograd, backprop)
+├── py_king_part_5/                    # Core DSA (trees, graphs, DP)
+├── py_king_part_6/                    # Applied Algorithms (KMP, Huffman, A*)
+├── py_king_part_7/                    # Supervised ML from Scratch
+├── py_king_part_8/                    # Unsupervised ML + Production Pipelines
+├── py_king_part_9/                    # Neural Networks from Scratch (NumPy only)
+├── py_king_part_10/                   # CNNs, RNNs & PyTorch Mastery
+├── py_king_part_11/                   # Transformers from the Ground Up
+├── py_king_part_12/                   # LLMs in Practice (LoRA, RAG, quantization)
+├── py_king_part_13/                   # ★ Speech & Audio AI — VAD Deep Dive ★
+├── py_king_part_14/                   # Computer Vision & Multimodal AI
+├── py_king_part_15/                   # Production ML Engineering & MLOps
+├── py_king_part_16/                   # Agentic AI & Advanced Architectures
+├── py_king_part_17/                   # Flagship Projects (Voice AI, RAG, Document AI)
+├── py_king_part_18/                   # Portfolio & Open Source Strategy
+├── py_king_part_19/                   # Interview Preparation & Job Search
+│
+├── resources/                         # Curated books, courses, communities
+├── mindset/                           # Daily frameworks, failure recovery, schedules
+│
+src/                                   # Reference implementations
+├── parallelism.py                     # Megatron-LM tensor parallelism (Row/Column splits)
+├── rl_grpo.py                         # GRPO reinforcement learning trainer
+└── mcts_search.py                     # Token-level Monte Carlo Tree Search
+```
+
+Each part contains:
+- **Concept documents** (`.md`) — Deep technical explanations with math, diagrams, and CPython internals
+- **Executable code** (`.py`) — Runnable from-scratch implementations, not library wrappers
 
 ---
 
-## 🚀 Getting Started
+## 🔬 What "From Scratch" Means Here
 
-### Prerequisites
+This repository is not a collection of tutorials or library calls. Every core algorithm is implemented by hand:
 
-Depending on the tech stack you choose to build here, ensure you have the appropriate runtimes installed:
-- **Node.js** (v18+) or **Python** (3.10+)
-- **Git** configured locally
-
-### Setup Steps
-
-1. **Clone the Repository:**
-   ```bash
-   git clone https://github.com/username/project.git
-   cd project
-   ```
-
-2. **Initialize Workspace:**
-   Follow the project's standard installation steps (e.g. `npm install` or `pip install -r requirements.txt`).
-
-3. **Environment Setup:**
-   Copy the example environment file and configure secrets:
-   ```bash
-   cp .env.example .env
-   ```
+| What | How |
+|------|-----|
+| Neural network | Pure NumPy — forward prop, backprop, all gradients derived on paper first |
+| Autograd engine | Custom `Value` class with computational graph and topological-sort backward pass |
+| Transformer | Every component separate — attention, multi-head, RoPE, RMSNorm, BPE tokenizer |
+| VAD system | From raw audio → MFCC extraction → LSTM classifier → streaming inference |
+| Optimizer | SGD, Momentum, Adam — with running mean/variance state tracking |
+| Data structures | Hash tables with open addressing, AVL trees with rotations, Dijkstra with heaps |
 
 ---
 
-## 🛠️ Developer Workflow
+## 📊 Progress
 
-To maintain code quality and structural integrity across the codebase, please adhere to the following workflow:
+> Updated as modules are completed.
 
-### 🌿 Branching Strategy
+| Phase | Status | Timeline |
+|-------|--------|----------|
+| Phase 0: Foundations (Python, Math, DSA) | 🔄 In Progress | Months 1-3 |
+| Phase 1: Classical ML & Deep Learning | ⬚ Planned | Months 4-6 |
+| Phase 2: Transformers, LLMs, Speech AI | ⬚ Planned | Months 7-12 |
+| Phase 3: Flagship Projects & Job Prep | ⬚ Planned | Months 13-18+ |
 
-We follow the standard GitHub Flow:
-- `main` represents production-ready code.
-- Create descriptive feature branches from `main` (e.g., `feature/user-auth` or `bugfix/issue-102`).
-- Open a Pull Request (PR) against `main` for code review.
+---
 
-### 📝 Commit Message Convention
+## 🛠️ Technical Stack
 
-We enforce the **Conventional Commits** standard. Commit messages must be structured as follows:
-
-```text
-<type>[optional scope]: <description>
-
-[optional body]
-
-[optional footer(s)]
-```
-
-#### Common Types:
-- `feat`: A new feature
-- `fix`: A bug fix
-- `docs`: Documentation changes
-- `style`: Changes that do not affect the meaning of the code (formatting, missing semi-colons, etc.)
-- `refactor`: A code change that neither fixes a bug nor adds a feature
-- `test`: Adding missing tests or correcting existing tests
-- `chore`: Changes to the build process or auxiliary tools and libraries
-
-Example:
-```text
-feat(auth): integrate OAuth2 login provider
-```
+- **Languages:** Python 3.10+, CUDA C++ (future), OpenAI Triton (future)
+- **Core Libraries:** NumPy, PyTorch, Hugging Face Transformers
+- **Infrastructure:** Docker, FastAPI, MLflow, Weights & Biases
+- **Audio:** librosa, scipy.signal, custom DSP pipelines
+- **Hardware:** NVIDIA GPUs (Colab/Paperspace for training runs)
 
 ---
 
 ## 🤝 Contributing
 
-Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Please read our [CONTRIBUTING.md](CONTRIBUTING.md) for details on our code of conduct and the process for submitting pull requests.
+This is primarily a personal learning repository, but if you find errors, have suggestions, or want to collaborate on implementations, PRs are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
 ## 📄 License
 
-Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
+MIT License. See [LICENSE](LICENSE) for details.
+
+---
+
+<p align="center">
+  <i>Built with discipline, not motivation. One commit at a time.</i>
+</p>
